@@ -74,11 +74,11 @@ Mar/2022 - Dez/2024
 
 ## Projetos em Destaque
 
-- **[playwright-bdd](https://github.com/CristianoSFMothe/playwright-bdd):** Web com Playwright e BDD (Cucumber/Gherkin), Page Objects e múltiplos ambientes.
+- **[playwright-typescript-serverest](https://github.com/CristianoSFMothe/playwright-typescript-serverest):** API, contrato e Web com Playwright e TypeScript, GitHub Actions e [relatório publicado](https://cristianosfmothe.github.io/playwright-typescript-serverest/).
 - **[api-serverest-cypress](https://github.com/CristianoSFMothe/api-serverest-cypress):** API com Cypress: login, usuários, produtos e carrinhos, com GitHub Actions.
 - **[cypress-orange-hrm](https://github.com/CristianoSFMothe/cypress-orange-hrm):** E2E com Cypress em sistema de gestão de RH, com GitHub Actions e relatório Mochawesome.
 - **[saucedemo-robot-appium](https://github.com/CristianoSFMothe/saucedemo-robot-appium):** Mobile Android com Robot Framework e Appium.
-- **[serverest-api-k6](https://github.com/CristianoSFMothe/serverest-api-k6):** Performance de API com k6: carga, estresse e relatório HTML.
+- **[serverest-api-k6](https://github.com/CristianoSFMothe/serverest-api-k6):** Performance de API com k6: carga, estresse, relatório HTML e GitHub Actions.
 - **[Hope](https://github.com/CristianoSFMothe/Hope):** E2E com Cypress em aplicação com mapa e geolocalização.
 
 ## Formação Acadêmica
