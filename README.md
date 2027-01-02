@@ -83,6 +83,24 @@ Automação Web com Cypress | Pipeline com GitHub Actions | Playwright | Robot F
 
 ## Tech Stack
 
+<div align="center">
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" alt="Cypress" />
+  <img src="https://img.shields.io/badge/Robot%20Framework-000000?style=for-the-badge&logo=robotframework&logoColor=white" alt="Robot Framework" />
+  <img src="https://img.shields.io/badge/Appium-662D91?style=for-the-badge&logo=appium&logoColor=white" alt="Appium" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white" alt="JMeter" />
+  <img src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white" alt="k6" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+</div>
+
 - **Linguagens:** JavaScript | TypeScript | Python | SQL
 - **Testes:** Playwright | Cypress | Robot Framework | Appium | Postman | JMeter | k6
 - **CI/CD e versionamento:** GitHub Actions | Cypress Cloud | Git | GitHub | Docker
@@ -95,8 +113,21 @@ Automação Web com Cypress | Pipeline com GitHub Actions | Playwright | Robot F
 ## GitHub Stats
 
 <div align="center">
+  <a href="https://github.com/CristianoSFMothe?tab=followers"><img src="https://img.shields.io/github/followers/CristianoSFMothe?label=Seguidores&style=for-the-badge&logo=github&color=0A66C2" alt="Seguidores no GitHub" /></a>
+
+  <br />
+
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CristianoSFMothe&theme=radical" alt="Resumo do perfil e das contribuições" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CristianoSFMothe&theme=radical" alt="Estatísticas do GitHub" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=CristianoSFMothe&theme=radical&utcOffset=-3" alt="Horários com mais commits" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CristianoSFMothe&theme=radical" alt="Linguagens mais usadas por commit" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CristianoSFMothe&theme=radical" alt="Linguagens por repositório" />
+</div>
+
+## Contribuições
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/CristianoSFMothe/CristianoSFMothe/output/snake.svg" width="100%" alt="Animação da cobrinha percorrendo os commits do gráfico de contribuições" />
 </div>
 
 ## Contato
