@@ -117,11 +117,11 @@ Automação Web com Cypress | Pipeline com GitHub Actions | Playwright | Robot F
 
   <br />
 
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CristianoSFMothe&theme=radical" alt="Resumo do perfil e das contribuições" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CristianoSFMothe&theme=radical" alt="Estatísticas do GitHub" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=CristianoSFMothe&theme=radical&utcOffset=-3" alt="Horários com mais commits" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CristianoSFMothe&theme=radical" alt="Linguagens mais usadas por commit" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CristianoSFMothe&theme=radical" alt="Linguagens por repositório" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CristianoSFMothe&theme=radical" width="98%" alt="Resumo do perfil e das contribuições" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CristianoSFMothe&theme=radical" width="48%" alt="Estatísticas do GitHub" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=CristianoSFMothe&theme=radical&utcOffset=-3" width="48%" alt="Horários com mais commits" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CristianoSFMothe&theme=radical" width="48%" alt="Linguagens mais usadas por commit" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CristianoSFMothe&theme=radical" width="48%" alt="Linguagens por repositório" />
 </div>
 
 ## Contribuições
