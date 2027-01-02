@@ -72,6 +72,15 @@ Mar/2022 - Dez/2024
 - **Tecnologias:** Cypress, Robot Framework, Appium, Postman, JMeter, GitHub Actions, Cypress Cloud.
 - **Liderança técnica:** treinamento de equipes, cenários BDD/Gherkin e gestão no Jira e Zephyr Scale.
 
+## Projetos em Destaque
+
+- **[playwright-bdd](https://github.com/CristianoSFMothe/playwright-bdd):** Web com Playwright e BDD (Cucumber/Gherkin), Page Objects e múltiplos ambientes.
+- **[api-serverest-cypress](https://github.com/CristianoSFMothe/api-serverest-cypress):** API com Cypress: login, usuários, produtos e carrinhos, com GitHub Actions.
+- **[cypress-orange-hrm](https://github.com/CristianoSFMothe/cypress-orange-hrm):** E2E com Cypress em sistema de gestão de RH, com GitHub Actions e relatório Mochawesome.
+- **[saucedemo-robot-appium](https://github.com/CristianoSFMothe/saucedemo-robot-appium):** Mobile Android com Robot Framework e Appium.
+- **[serverest-api-k6](https://github.com/CristianoSFMothe/serverest-api-k6):** Performance de API com k6: carga, estresse e relatório HTML.
+- **[Hope](https://github.com/CristianoSFMothe/Hope):** E2E com Cypress em aplicação com mapa e geolocalização.
+
 ## Formação Acadêmica
 
 - Pós-graduação em Engenharia de Software, UniAmérica Descomplica, concluída em 2026
