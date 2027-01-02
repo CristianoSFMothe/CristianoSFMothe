@@ -95,8 +95,8 @@ Automação Web com Cypress | Pipeline com GitHub Actions | Playwright | Robot F
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CristianoSFMothe&theme=radical" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=CristianoSFMothe&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CristianoSFMothe&theme=radical" alt="Estatísticas do GitHub" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CristianoSFMothe&theme=radical" alt="Linguagens mais usadas por commit" />
 </div>
 
 ## Contato
